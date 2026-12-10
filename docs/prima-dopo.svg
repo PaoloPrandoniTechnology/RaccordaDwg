@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="520" height="200" fill="#ffffff"/>
+  <text x="120" y="28" text-anchor="middle" font-size="16" fill="#1e4078" font-weight="600">Prima</text>
+  <path d="M40 170 L40 50 L200 50 L200 170 Z" fill="none" stroke="#333" stroke-width="3"/>
+  <g fill="#e05a2a"><circle cx="40" cy="50" r="5"/><circle cx="200" cy="50" r="5"/><circle cx="40" cy="170" r="5"/><circle cx="200" cy="170" r="5"/></g>
+  <text x="260" y="115" text-anchor="middle" font-size="30" fill="#1e4078">&#x2192;</text>
+  <text x="400" y="28" text-anchor="middle" font-size="16" fill="#1e4078" font-weight="600">Dopo (raggio R)</text>
+  <path d="M320 145 L320 75 A25 25 0 0 1 345 50 L455 50 A25 25 0 0 1 480 75 L480 145 A25 25 0 0 1 455 170 L345 170 A25 25 0 0 1 320 145 Z" fill="none" stroke="#333" stroke-width="3"/>
+  <line x1="345" y1="75" x2="327" y2="57" stroke="#ff9628" stroke-width="2"/>
+  <circle cx="345" cy="75" r="3" fill="#ff9628"/>
+  <text x="352" y="92" font-size="13" fill="#ff9628">R</text>
+</svg>
